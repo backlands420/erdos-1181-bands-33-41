@@ -23,8 +23,8 @@ for k ≤ 20 (erdosproblemaday.com working report on #1181) and for 20 ≤ k ≤
 
 Consequence: since ⌊log n⌋ = k and log n ≥ k on band k, q(n,⌊log n⌋) ≤ max q_k ≤ 0.1663·k² ≤ 0.1663·(log n)²
 for e^33 ≤ n < e^42 (the largest ratio max q_k / k² in these bands is 181/33² = 0.16621, at k = 33). Together with the earlier tables, q(n,⌊log n⌋) < 0.283(log n)²
-for every 3 ≤ n < e^42 with ⌊log n⌋ ≥ 20. The ratio max q / k² keeps falling (0.283 at k=20, 0.187 at
-k=32, 0.142 at k=41), consistent with Tao's heuristic q ≍ log n·log log n / log log log n.
+for every 3 ≤ n < e^42 with ⌊log n⌋ ≥ 20. The ratio max q / k² tends to fall, though not at every step (0.283 at k=20, 0.187 at
+k=32, 0.142 at k=41; corrected 24 Dec 2026, as pointed out by the Erdős Problem a Day review), consistent with Tao's heuristic q ≍ log n·log log n / log log log n.
 
 Machine-readable table: `table_k20_41.txt` (k L U maxq count maximisers…). Rows 20–32 are our own
 recomputation and agree exactly with the published tables.
